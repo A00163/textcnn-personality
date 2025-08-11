@@ -1,0 +1,6 @@
+torch==2.1.0
+torchtext==0.15.1
+transformers
+scikit-learn
+pandas
+nltk
