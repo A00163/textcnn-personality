@@ -16,7 +16,4 @@ It is built with PyTorch and TorchText, and uses **GloVe word embeddings** to en
 
 ---
 
-## 📁 Dataset
-
-The dataset should include the following CSV files:
 
